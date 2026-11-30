@@ -1,7 +1,12 @@
 {
-  "updated": "2026-11-27T03:14:11+00:00",
+  "updated": "2026-11-30T22:24:13+00:00",
   "source": "rss",
   "videos": [
+    {
+      "id": "mEqO9ieLc1c",
+      "title": "Rogue Leveling WoW Forever Alminster of Azeroth Morning Show Ep: 44 Dev Nots & Updates",
+      "published": "2026-11-30T14:30:08+00:00"
+    },
     {
       "id": "gCFHyo4X5-Y",
       "title": "Go Eagles!!",
@@ -56,11 +61,6 @@
       "id": "nirtnuwfFsA",
       "title": "Druid PvP Battlegrounds WoW Forever Alminster of Azeroth Morning Show Ep: 42 Dev Nots & Updates",
       "published": "2026-11-24T06:28:04+00:00"
-    },
-    {
-      "id": "aQzEu0E0uEs",
-      "title": "Alminster of Azeroth",
-      "published": "2026-11-21T18:14:59+00:00"
     }
   ]
 }
