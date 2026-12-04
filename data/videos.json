@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-03T11:46:31+00:00",
+  "updated": "2026-12-04T07:25:59+00:00",
   "source": "rss",
   "videos": [
+    {
+      "id": "GWYy20JQDB4",
+      "title": "Rogue Battlegrounds WoW Forever Alminster of Azeroth Morning Show Ep: 47 Dev Nots & Updates",
+      "published": "2026-12-03T14:10:13+00:00"
+    },
     {
       "id": "vKV45tIyQAE",
       "title": "Rogue Leveling WoW Forever Alminster of Azeroth Morning Show Ep: 46 Dev Nots & Updates",
@@ -56,11 +61,6 @@
       "id": "EBpg_mfzb-g",
       "title": "Happy Thanksgiving",
       "published": "2026-11-26T20:50:01+00:00"
-    },
-    {
-      "id": "_BsTLa_4Chs",
-      "title": "When you play Horde and Alliance",
-      "published": "2026-11-26T20:29:24+00:00"
     }
   ]
 }
