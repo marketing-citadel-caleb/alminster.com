@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-07T10:29:08+00:00",
+  "updated": "2026-12-07T23:59:55+00:00",
   "source": "rss",
   "videos": [
+    {
+      "id": "VqCKuf247Rk",
+      "title": "Dwarf Rogue Leveling WoW Forever Alminster of Azeroth Morning Show Ep: 50 Dev Nots & Updates",
+      "published": "2026-12-07T14:18:55+00:00"
+    },
     {
       "id": "qwh68LdpR_4",
       "title": "Hall of Thanes Dwarf Rogue Leveling & Crafting",
@@ -56,11 +61,6 @@
       "id": "Zcdci1nWH5o",
       "title": "HTG-M",
       "published": "2026-11-27T00:35:53+00:00"
-    },
-    {
-      "id": "OELM7YYuduk",
-      "title": "That Tauren - Gnome conflict lmao!!",
-      "published": "2026-11-27T00:03:05+00:00"
     }
   ]
 }
