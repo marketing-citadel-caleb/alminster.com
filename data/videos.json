@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-08T22:07:57+00:00",
+  "updated": "2026-12-09T21:54:02+00:00",
   "source": "rss",
   "videos": [
     {
+      "id": "qrIKNh2sLIA",
+      "title": "Sleeping Bag Quest WoW Forever Alminster of Azeroth Morning Show Ep: 52 Dev Nots & Updates",
+      "published": "2026-12-09T14:34:05+00:00"
+    },
+    {
       "id": "k5aagA1TrEQ",
       "title": "Deadmines Tips & Tricks WoW Forever Alminster of Azeroth Morning Show Ep: 51 Dev Nots & Updates",
-      "published": "2026-12-08T15:54:56+00:00"
+      "published": "2026-12-09T07:11:31+00:00"
     },
     {
       "id": "VqCKuf247Rk",
@@ -56,11 +61,6 @@
       "id": "gCFHyo4X5-Y",
       "title": "Go Eagles!!",
       "published": "2026-11-27T01:20:28+00:00"
-    },
-    {
-      "id": "cPK-jsVJNcs",
-      "title": "Go Cowboys!!",
-      "published": "2026-11-27T01:09:37+00:00"
     }
   ]
 }
