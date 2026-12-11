@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-11T03:40:06+00:00",
+  "updated": "2026-12-11T20:12:52+00:00",
   "source": "rss",
   "videos": [
     {
+      "id": "gpDR0WgfejY",
+      "title": "Rogue SFK Solo Quest WoW Forever Alminster of Azeroth Morning Show Ep: 54 Dev Nots & Updates",
+      "published": "2026-12-11T18:47:20+00:00"
+    },
+    {
       "id": "vI9ya2kOGRo",
       "title": "Rep Grinding WoW Forever Alminster of Azeroth Morning Show Ep: 53 Dev Nots & Updates",
-      "published": "2026-12-10T19:31:11+00:00"
+      "published": "2026-12-11T07:55:00+00:00"
     },
     {
       "id": "qrIKNh2sLIA",
@@ -56,11 +61,6 @@
       "id": "tZGUYycODHE",
       "title": "Rogue Leveling WoW Forever Alminster of Azeroth Morning Show Ep: 45 Dev Nots & Updates",
       "published": "2026-12-02T04:25:26+00:00"
-    },
-    {
-      "id": "mEqO9ieLc1c",
-      "title": "Rogue Leveling WoW Forever Alminster of Azeroth Morning Show Ep: 44 Dev Nots & Updates",
-      "published": "2026-12-01T04:32:01+00:00"
     }
   ]
 }
