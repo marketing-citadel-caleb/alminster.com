@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-17T14:40:10+00:00",
+  "updated": "2026-12-18T08:29:30+00:00",
   "source": "rss",
   "videos": [
+    {
+      "id": "V7h2E0O8m38",
+      "title": "Warlock Leveling WoW Forever Alminster of Azeroth Morning Show Ep: 57 Dev Nots & Updates",
+      "published": "2026-12-18T02:39:39+00:00"
+    },
     {
       "id": "AaxMfcxNVDs",
       "title": "Multiboxing Warlock Shaman WoW Forever Alminster of Azeroth Morning Show Ep: 56 Dev Nots & Updates",
@@ -56,11 +61,6 @@
       "id": "GWYy20JQDB4",
       "title": "Rogue Battlegrounds WoW Forever Alminster of Azeroth Morning Show Ep: 47 Dev Nots & Updates",
       "published": "2026-12-04T07:50:51+00:00"
-    },
-    {
-      "id": "vKV45tIyQAE",
-      "title": "Rogue Leveling WoW Forever Alminster of Azeroth Morning Show Ep: 46 Dev Nots & Updates",
-      "published": "2026-12-03T06:27:48+00:00"
     }
   ]
 }
